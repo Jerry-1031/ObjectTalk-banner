@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&family=Nunito:wght@200..1000&family=Noto+Sans+SC:wght@500..900&display=block" rel="stylesheet">
+<style>
+@page{size:800mm 2000mm;margin:0}
+*{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+html,body{margin:0;padding:0}
+@media screen{body{background:#8a8f98;display:flex;justify-content:center;padding:20px 0} #bn{box-shadow:0 10px 40px #0005}}
+@media print{#bn{zoom:3.7795275591!important}}
+</style></head><body>
+<style id="bn-style">
+#bn{--ink:#2d3748;--paper:#fff9f5;--green:#12863c;--sec:#566174;--peach:#fdbcb4;--sky:#add8e6;--sun:#ffd166;--lav:#e6e6fa;--mint:#b5efbd;
+  position:relative;width:800px;height:2000px;overflow:hidden;background:var(--paper);color:var(--ink);
+  font-family:'Nunito Variable','Nunito','Noto Sans SC','Microsoft YaHei',sans-serif;box-sizing:border-box;padding:46px 40px 0;
+  -webkit-font-smoothing:antialiased;}
+#bn *{box-sizing:border-box;margin:0;}
+#bn .dots{position:absolute;inset:0;background-image:radial-gradient(#2d374814 1.6px,transparent 1.6px);background-size:22px 22px;z-index:0}
+#bn .blob{position:absolute;border-radius:60% 40% 30% 70%/60% 30% 70% 40%;z-index:0}
+#bn .z{position:relative;z-index:2}
+#bn svg.i{width:1em;height:1em;fill:none;stroke:currentColor;stroke-width:2.3;stroke-linecap:round;stroke-linejoin:round;flex-shrink:0}
+#bn .zh{font-family:'Noto Sans SC','Microsoft YaHei',sans-serif}
+/* header */
+#bn .top{display:flex;align-items:center;justify-content:space-between}
+#bn .wm{display:flex;align-items:center;gap:16px;font-family:'Fredoka Variable','Fredoka',sans-serif;font-size:62px;font-weight:650;letter-spacing:-1px;line-height:1}
+#bn .wm img{width:70px;height:70px}
+#bn .wm b{font-weight:650;color:var(--green)}
+#bn .chip{display:inline-flex;align-items:center;gap:9px;border:2.5px solid var(--ink);border-radius:999px;padding:9px 18px;font-weight:850;font-size:19px;background:#fff;box-shadow:3px 3px 0 var(--ink);white-space:nowrap}
+#bn .chip.sun{line-height:1.2;text-align:center;background:var(--sun);font-size:15px;padding:7px 14px;box-shadow:2px 2px 0 var(--ink)}
+/* hero copy */
+#bn h1{font-family:'Noto Sans SC','Microsoft YaHei',sans-serif;font-weight:900;font-size:86px;line-height:1.2;letter-spacing:-3px;margin-top:30px}
+#bn h1 em{font-style:normal;color:var(--green)}
+#bn .sub{font-size:31px;font-weight:800;color:var(--sec);margin-top:10px;letter-spacing:1px}
+#bn .keys{display:flex;gap:14px;margin-top:18px}
+#bn .keys .chip{font-size:22px;padding:10px 20px}
+#bn .keys .chip svg{font-size:26px}
+/* clay frame (pitch-cover-native) */
+#bn .frame{position:relative;border:3px solid var(--ink);border-radius:30px;overflow:hidden;box-shadow:7px 7px 0 var(--ink);background:#edece7}
+#bn .frame>img.fill{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+#bn .hero{height:438px;margin-top:28px}
+#bn .role{position:absolute;display:flex;align-items:center;gap:9px;border:2.5px solid var(--ink);border-radius:30px;padding:9px 16px;font-size:19px;font-weight:850;box-shadow:3px 3px 0 var(--ink)}
+#bn .role svg{font-size:22px}
+#bn .bubble{position:absolute;background:#fff9f5f5;border:2.5px solid var(--ink);border-radius:16px;padding:12px 18px;box-shadow:4px 4px 0 var(--ink)}
+#bn .bubble b{display:block;font-family:'Nunito Variable','Nunito',sans-serif;font-size:25px;font-weight:850;line-height:1.25}
+#bn .bubble span{display:block;font-size:16px;font-weight:800;color:var(--sec);margin-top:4px}
+#bn .audio{position:absolute;display:grid;place-items:center;width:70px;height:64px;background:var(--sun);border:3px solid var(--ink);border-radius:20px;box-shadow:3px 3px 0 var(--ink);font-size:34px}
+#bn .cap{position:absolute;left:22px;bottom:20px;padding:12px 20px;border:2.5px solid var(--ink);border-radius:15px;background:#fff9f5f2}
+#bn .cap span{display:block;font-size:13px;font-weight:850;letter-spacing:1.8px;margin-bottom:4px}
+#bn .cap b{font-size:25px;font-weight:900}
+/* sections */
+#bn .eyebrow{display:flex;align-items:center;gap:12px;font-size:17px;font-weight:850;letter-spacing:2.5px;margin-top:32px}
+#bn .eyebrow i{display:inline-grid;place-items:center;width:38px;height:38px;border:2.5px solid var(--ink);border-radius:11px;font-style:normal;font-size:17px;letter-spacing:0;box-shadow:2px 2px 0 var(--ink)}
+#bn h2{font-family:'Noto Sans SC','Microsoft YaHei',sans-serif;font-weight:900;font-size:46px;letter-spacing:-1px;line-height:1.25;margin-top:8px}
+#bn h2 em{font-style:normal;color:var(--green)}
+#bn .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px 12px;margin-top:16px}
+#bn .tile{height:150px;border-radius:20px;border-width:2.5px;box-shadow:4px 4px 0 var(--ink)}
+#bn .tile .lab{position:absolute;left:10px;bottom:10px;padding:6px 12px;border:2px solid var(--ink);border-radius:11px;background:#fff9f5f2}
+#bn .tile .lab b{display:block;font-size:20px;font-weight:900;line-height:1.2}
+#bn .tile .lab span{display:block;font-size:13px;font-weight:800;color:var(--sec)}
+#bn .tile .ai{position:absolute;right:9px;top:9px;display:flex;align-items:center;gap:5px;padding:4px 10px;border:2px solid var(--ink);border-radius:999px;background:var(--sun);font-size:13px;font-weight:900}
+#bn .duo{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:16px}
+#bn .card{height:226px;border-radius:24px}
+#bn .card .tag{position:absolute;left:14px;top:14px;display:flex;align-items:center;gap:8px;padding:7px 14px;border:2.5px solid var(--ink);border-radius:999px;font-size:18px;font-weight:900;box-shadow:2px 2px 0 var(--ink)}
+#bn .card .tag svg{font-size:20px}
+#bn .agent{background:var(--lav)}
+#bn .objs{position:absolute;left:10px;right:10px;top:58px;display:grid;grid-template-columns:repeat(4,1fr);justify-items:center;row-gap:2px}
+#bn .objs img{width:58px;height:58px;object-fit:contain;filter:drop-shadow(2px 3px 0 #2d374826)}
+#bn .steps{position:absolute;left:12px;right:12px;bottom:12px;display:flex;align-items:center;justify-content:space-between}
+#bn .steps span{padding:4px 7px;border:2px solid var(--ink);border-radius:8px;font-size:12.5px;font-weight:900}
+#bn .steps svg{font-size:13px}
+/* footer */
+#bn .foot{position:absolute;left:40px;right:40px;bottom:40px;display:flex;align-items:center;gap:20px;padding:14px 20px;background:#fff;border:3px solid var(--ink);border-radius:26px;box-shadow:6px 6px 0 var(--ink)}
+#bn .qr{width:106px;height:106px;flex-shrink:0;border:2.5px solid var(--ink);border-radius:14px;padding:7px;background:#fff}
+#bn .qr img,#bn .qr svg{width:100%;height:100%;display:block}
+#bn .foot h3{font-family:'Noto Sans SC','Microsoft YaHei',sans-serif;font-size:33px;font-weight:900;letter-spacing:-0.5px}
+#bn .foot p{font-size:19px;font-weight:800;margin-top:6px}
+#bn .foot p.s{font-size:15px;color:var(--sec);margin-top:4px}
+#bn .play{margin-left:auto;flex-shrink:0;display:flex;flex-direction:column;align-items:flex-end;gap:10px}
+#bn .btn{display:inline-flex;align-items:center;gap:8px;padding:9px 14px;border:2.5px solid var(--ink);border-radius:15px;background:var(--mint);box-shadow:3px 3px 0 var(--ink);font-size:18px;font-weight:900;white-space:nowrap}
+#bn .stack{font-size:12px;white-space:nowrap;font-weight:800;color:var(--sec);text-align:right;line-height:1.5}
+#bn .float{position:absolute;z-index:5;object-fit:contain;filter:drop-shadow(4px 6px 0 #2d374822)}
+#bn .tone-peach{background:var(--peach)}#bn .tone-sky{background:var(--sky)}#bn .tone-sun{background:var(--sun)}#bn .tone-lav{background:var(--lav)}#bn .tone-mint{background:var(--mint)}
+</style>
+<div id="bn">
+  <div class="dots"></div>
+  <div class="blob" style="width:430px;height:400px;right:-170px;top:120px;background:#fdbcb455"></div>
+  <div class="blob" style="width:380px;height:360px;left:-200px;top:980px;background:#add8e655"></div>
+  <div class="blob" style="width:360px;height:330px;right:-190px;top:1450px;background:#ffd16640"></div>
+
+  <img class="float" src="assets/rocket.png" style="width:120px;right:70px;top:150px;transform:rotate(14deg)">
+  <img class="float" src="assets/cupcake.png" style="width:96px;right:34px;top:398px;transform:rotate(-10deg)">
+  <img class="float" src="assets/teddy_bear.png" style="width:108px;right:150px;top:908px;transform:rotate(-8deg)">
+  <img class="float" src="assets/game_controller.png" style="width:96px;right:30px;top:924px;transform:rotate(12deg)">
+
+  <div class="z top">
+    <div class="wm"><img src="assets/favicon.svg"><span>Object<b>Talk</b></span></div>
+    <span class="chip sun">ShanghaiTech<br>Techathon 2026</span>
+  </div>
+
+  <h1 class="z">你说清楚，<br><em>队友才能通关。</em></h1>
+  <p class="z sub zh">双人合作的 3D 英语沟通游戏</p>
+  <div class="z keys zh">
+    <span class="chip"><svg class="i" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>双人协作</span>
+    <span class="chip"><svg class="i" viewBox="0 0 24 24"><path d="M12 8V4H8"/><rect width="16" height="12" x="4" y="8" rx="2"/><path d="M2 14h2"/><path d="M20 14h2"/><path d="M15 13v2"/><path d="M9 13v2"/></svg>真人或 AI 队友</span>
+    <span class="chip"><svg class="i" viewBox="0 0 24 24"><path d="M2 10v3"/><path d="M6 6v11"/><path d="M10 3v18"/><path d="M14 8v7"/><path d="M18 5v13"/><path d="M22 10v3"/></svg>语音优先</span>
+  </div>
+
+  <div class="z frame hero">
+    <img class="fill" src="assets/study.jpg" style="object-position:50% 40%">
+    <span class="role tone-peach zh" style="left:20px;top:20px"><svg class="i" viewBox="0 0 24 24"><path d="M3 7V5a2 2 0 0 1 2-2h2"/><path d="M17 3h2a2 2 0 0 1 2 2v2"/><path d="M21 17v2a2 2 0 0 1-2 2h-2"/><path d="M7 21H5a2 2 0 0 1-2-2v-2"/><circle cx="12" cy="12" r="1"/><path d="M18.944 12.33a1 1 0 0 0 0-.66 7.5 7.5 0 0 0-13.888 0 1 1 0 0 0 0 .66 7.5 7.5 0 0 0 13.888 0"/></svg>Guide · 看得到目标</span>
+    <div class="bubble" style="left:20px;top:76px"><b>“Move the rocket<br>next to the books.”</b></div>
+    <span class="role tone-sky zh" style="right:20px;bottom:96px"><svg class="i" viewBox="0 0 24 24"><line x1="6" x2="10" y1="11" y2="11"/><line x1="8" x2="8" y1="9" y2="13"/><line x1="15" x2="15.01" y1="12" y2="12"/><line x1="18" x2="18.01" y1="10" y2="10"/><path d="M17.32 5H6.68a4 4 0 0 0-3.978 3.59C2.604 9.416 2 14.456 2 16a3 3 0 0 0 3 3c1 0 1.5-.5 2-1l1.414-1.414A2 2 0 0 1 9.828 16h4.344a2 2 0 0 1 1.414.586L17 18c.5.5 1 1 2 1a3 3 0 0 0 3-3c0-1.545-.604-6.584-.685-7.258A4 4 0 0 0 17.32 5z"/></svg>Builder · 负责动手</span>
+    <div class="bubble" style="right:20px;bottom:20px"><b>“My left or your left?”</b></div>
+    <span class="audio" style="left:318px;top:120px"><svg class="i" viewBox="0 0 24 24"><path d="M2 10v3"/><path d="M6 6v11"/><path d="M10 3v18"/><path d="M14 8v7"/><path d="M18 5v13"/><path d="M22 10v3"/></svg></span>
+    <div class="cap zh"><span>COZY STUDY · 书房</span><b>一人看目标，一人来行动</b></div>
+  </div>
+
+  <div class="z eyebrow"><i class="tone-sun">01</i>WORLDS · 生活场景</div>
+  <h2 class="z">8 个日常场景，<em>开口才能通关</em></h2>
+  <div class="z grid zh">
+    <div class="frame tile"><img class="fill" src="assets/cafe.jpg" style="object-position:40% 50%"><div class="lab"><b>咖啡馆</b><span>数量 · 礼貌点单</span></div></div>
+    <div class="frame tile"><img class="fill" src="assets/town.jpg"><div class="lab"><b>小镇</b><span>问路 · 地标</span></div></div>
+    <div class="frame tile"><img class="fill" src="assets/night.jpg"><div class="lab"><b>夜市</b><span>多步沟通 · 购物</span></div></div>
+    <div class="frame tile"><img class="fill" src="assets/game-bedroom.jpg" style="object-position:70% 60%"><div class="lab"><b>卧室</b><span>家具 · 位置</span></div></div>
+    <div class="frame tile"><img class="fill" src="assets/music.jpg" style="object-position:50% 45%"><span class="ai">✦ AI 生成</span><div class="lab"><b>音乐室</b><span>Scene Agent 关卡</span></div></div>
+    <div class="frame tile"><img class="fill" src="assets/fruit.jpg" style="object-position:50% 55%"><span class="ai">✦ AI 生成</span><div class="lab"><b>水果市场</b><span>Scene Agent 关卡</span></div></div>
+  </div>
+
+  <div class="z eyebrow"><i class="tone-peach">02</i>AI FEEDBACK · 复盘与生成</div>
+  <h2 class="z">玩完就复盘，<em>下次说得更清楚</em></h2>
+  <div class="z duo zh">
+    <div class="frame card"><img src="assets/results.jpg" style="position:absolute;width:124.1%;left:-13.8%;top:-33px;max-width:none"><span class="tag tone-sun" style="top:auto;bottom:12px"><svg class="i" viewBox="0 0 24 24"><path d="M13.4 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-7.4"/><path d="M2 6h4"/><path d="M2 10h4"/><path d="M2 14h4"/><path d="M2 18h4"/><path d="M21.378 5.626a1 1 0 1 0-3.004-3.004l-5.01 5.012a2 2 0 0 0-.506.854l-.837 2.87a.5.5 0 0 0 .62.62l2.87-.837a2 2 0 0 0 .854-.506z"/></svg>赛后 AI 复盘</span></div>
+    <div class="frame card agent"><span class="tag tone-mint"><svg class="i" viewBox="0 0 24 24"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"/><path d="m3.3 7 8.7 5 8.7-5"/><path d="M12 22V12"/></svg>131 个 Rodin 3D 模型</span>
+      <div class="objs"><img src="assets/guitar.png"><img src="assets/bubble-tea.png"><img src="assets/strawberry.png"><img src="assets/kitten.png"><img src="assets/trumpet.png"><img src="assets/pineapple.png"><img src="assets/dumpling.png"><img src="assets/sneaker.png"></div>
+      <div class="cap" style="left:12px;right:12px;bottom:12px;padding:7px 10px;text-align:center"><b style="font-size:17px;white-space:nowrap">Scene Agent · 一句话生成关卡</b></div>
+    </div>
+  </div>
+
+  <div class="foot z">
+    <div class="qr" id="bn-qr"><svg version="1.1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 116 116"  preserveAspectRatio="xMinYMin meet"><rect width="100%" height="100%" fill="white" cx="0" cy="0"/><path d="M0,0l4,0 0,4 -4,0 0,-4z M4,0l4,0 0,4 -4,0 0,-4z M8,0l4,0 0,4 -4,0 0,-4z M12,0l4,0 0,4 -4,0 0,-4z M16,0l4,0 0,4 -4,0 0,-4z M20,0l4,0 0,4 -4,0 0,-4z M24,0l4,0 0,4 -4,0 0,-4z M32,0l4,0 0,4 -4,0 0,-4z M48,0l4,0 0,4 -4,0 0,-4z M52,0l4,0 0,4 -4,0 0,-4z M60,0l4,0 0,4 -4,0 0,-4z M64,0l4,0 0,4 -4,0 0,-4z M72,0l4,0 0,4 -4,0 0,-4z M88,0l4,0 0,4 -4,0 0,-4z M92,0l4,0 0,4 -4,0 0,-4z M96,0l4,0 0,4 -4,0 0,-4z M100,0l4,0 0,4 -4,0 0,-4z M104,0l4,0 0,4 -4,0 0,-4z M108,0l4,0 0,4 -4,0 0,-4z M112,0l4,0 0,4 -4,0 0,-4z M0,4l4,0 0,4 -4,0 0,-4z M24,4l4,0 0,4 -4,0 0,-4z M40,4l4,0 0,4 -4,0 0,-4z M48,4l4,0 0,4 -4,0 0,-4z M52,4l4,0 0,4 -4,0 0,-4z M64,4l4,0 0,4 -4,0 0,-4z M68,4l4,0 0,4 -4,0 0,-4z M76,4l4,0 0,4 -4,0 0,-4z M80,4l4,0 0,4 -4,0 0,-4z M88,4l4,0 0,4 -4,0 0,-4z M112,4l4,0 0,4 -4,0 0,-4z M0,8l4,0 0,4 -4,0 0,-4z M8,8l4,0 0,4 -4,0 0,-4z M12,8l4,0 0,4 -4,0 0,-4z M16,8l4,0 0,4 -4,0 0,-4z M24,8l4,0 0,4 -4,0 0,-4z M36,8l4,0 0,4 -4,0 0,-4z M48,8l4,0 0,4 -4,0 0,-4z M64,8l4,0 0,4 -4,0 0,-4z M68,8l4,0 0,4 -4,0 0,-4z M72,8l4,0 0,4 -4,0 0,-4z M76,8l4,0 0,4 -4,0 0,-4z M80,8l4,0 0,4 -4,0 0,-4z M88,8l4,0 0,4 -4,0 0,-4z M96,8l4,0 0,4 -4,0 0,-4z M100,8l4,0 0,4 -4,0 0,-4z M104,8l4,0 0,4 -4,0 0,-4z M112,8l4,0 0,4 -4,0 0,-4z M0,12l4,0 0,4 -4,0 0,-4z M8,12l4,0 0,4 -4,0 0,-4z M12,12l4,0 0,4 -4,0 0,-4z M16,12l4,0 0,4 -4,0 0,-4z M24,12l4,0 0,4 -4,0 0,-4z M32,12l4,0 0,4 -4,0 0,-4z M44,12l4,0 0,4 -4,0 0,-4z M48,12l4,0 0,4 -4,0 0,-4z M56,12l4,0 0,4 -4,0 0,-4z M60,12l4,0 0,4 -4,0 0,-4z M64,12l4,0 0,4 -4,0 0,-4z M72,12l4,0 0,4 -4,0 0,-4z M76,12l4,0 0,4 -4,0 0,-4z M88,12l4,0 0,4 -4,0 0,-4z M96,12l4,0 0,4 -4,0 0,-4z M100,12l4,0 0,4 -4,0 0,-4z M104,12l4,0 0,4 -4,0 0,-4z M112,12l4,0 0,4 -4,0 0,-4z M0,16l4,0 0,4 -4,0 0,-4z M8,16l4,0 0,4 -4,0 0,-4z M12,16l4,0 0,4 -4,0 0,-4z M16,16l4,0 0,4 -4,0 0,-4z M24,16l4,0 0,4 -4,0 0,-4z M32,16l4,0 0,4 -4,0 0,-4z M40,16l4,0 0,4 -4,0 0,-4z M52,16l4,0 0,4 -4,0 0,-4z M60,16l4,0 0,4 -4,0 0,-4z M64,16l4,0 0,4 -4,0 0,-4z M68,16l4,0 0,4 -4,0 0,-4z M88,16l4,0 0,4 -4,0 0,-4z M96,16l4,0 0,4 -4,0 0,-4z M100,16l4,0 0,4 -4,0 0,-4z M104,16l4,0 0,4 -4,0 0,-4z M112,16l4,0 0,4 -4,0 0,-4z M0,20l4,0 0,4 -4,0 0,-4z M24,20l4,0 0,4 -4,0 0,-4z M32,20l4,0 0,4 -4,0 0,-4z M48,20l4,0 0,4 -4,0 0,-4z M52,20l4,0 0,4 -4,0 0,-4z M64,20l4,0 0,4 -4,0 0,-4z M68,20l4,0 0,4 -4,0 0,-4z M72,20l4,0 0,4 -4,0 0,-4z M76,20l4,0 0,4 -4,0 0,-4z M88,20l4,0 0,4 -4,0 0,-4z M112,20l4,0 0,4 -4,0 0,-4z M0,24l4,0 0,4 -4,0 0,-4z M4,24l4,0 0,4 -4,0 0,-4z M8,24l4,0 0,4 -4,0 0,-4z M12,24l4,0 0,4 -4,0 0,-4z M16,24l4,0 0,4 -4,0 0,-4z M20,24l4,0 0,4 -4,0 0,-4z M24,24l4,0 0,4 -4,0 0,-4z M32,24l4,0 0,4 -4,0 0,-4z M40,24l4,0 0,4 -4,0 0,-4z M48,24l4,0 0,4 -4,0 0,-4z M56,24l4,0 0,4 -4,0 0,-4z M64,24l4,0 0,4 -4,0 0,-4z M72,24l4,0 0,4 -4,0 0,-4z M80,24l4,0 0,4 -4,0 0,-4z M88,24l4,0 0,4 -4,0 0,-4z M92,24l4,0 0,4 -4,0 0,-4z M96,24l4,0 0,4 -4,0 0,-4z M100,24l4,0 0,4 -4,0 0,-4z M104,24l4,0 0,4 -4,0 0,-4z M108,24l4,0 0,4 -4,0 0,-4z M112,24l4,0 0,4 -4,0 0,-4z M32,28l4,0 0,4 -4,0 0,-4z M36,28l4,0 0,4 -4,0 0,-4z M44,28l4,0 0,4 -4,0 0,-4z M48,28l4,0 0,4 -4,0 0,-4z M60,28l4,0 0,4 -4,0 0,-4z M68,28l4,0 0,4 -4,0 0,-4z M0,32l4,0 0,4 -4,0 0,-4z M16,32l4,0 0,4 -4,0 0,-4z M24,32l4,0 0,4 -4,0 0,-4z M28,32l4,0 0,4 -4,0 0,-4z M32,32l4,0 0,4 -4,0 0,-4z M44,32l4,0 0,4 -4,0 0,-4z M48,32l4,0 0,4 -4,0 0,-4z M68,32l4,0 0,4 -4,0 0,-4z M76,32l4,0 0,4 -4,0 0,-4z M80,32l4,0 0,4 -4,0 0,-4z M84,32l4,0 0,4 -4,0 0,-4z M88,32l4,0 0,4 -4,0 0,-4z M92,32l4,0 0,4 -4,0 0,-4z M96,32l4,0 0,4 -4,0 0,-4z M100,32l4,0 0,4 -4,0 0,-4z M112,32l4,0 0,4 -4,0 0,-4z M16,36l4,0 0,4 -4,0 0,-4z M28,36l4,0 0,4 -4,0 0,-4z M36,36l4,0 0,4 -4,0 0,-4z M40,36l4,0 0,4 -4,0 0,-4z M44,36l4,0 0,4 -4,0 0,-4z M52,36l4,0 0,4 -4,0 0,-4z M56,36l4,0 0,4 -4,0 0,-4z M60,36l4,0 0,4 -4,0 0,-4z M64,36l4,0 0,4 -4,0 0,-4z M68,36l4,0 0,4 -4,0 0,-4z M72,36l4,0 0,4 -4,0 0,-4z M84,36l4,0 0,4 -4,0 0,-4z M88,36l4,0 0,4 -4,0 0,-4z M92,36l4,0 0,4 -4,0 0,-4z M96,36l4,0 0,4 -4,0 0,-4z M100,36l4,0 0,4 -4,0 0,-4z M104,36l4,0 0,4 -4,0 0,-4z M108,36l4,0 0,4 -4,0 0,-4z M112,36l4,0 0,4 -4,0 0,-4z M4,40l4,0 0,4 -4,0 0,-4z M12,40l4,0 0,4 -4,0 0,-4z M24,40l4,0 0,4 -4,0 0,-4z M28,40l4,0 0,4 -4,0 0,-4z M44,40l4,0 0,4 -4,0 0,-4z M60,40l4,0 0,4 -4,0 0,-4z M64,40l4,0 0,4 -4,0 0,-4z M68,40l4,0 0,4 -4,0 0,-4z M80,40l4,0 0,4 -4,0 0,-4z M88,40l4,0 0,4 -4,0 0,-4z M92,40l4,0 0,4 -4,0 0,-4z M112,40l4,0 0,4 -4,0 0,-4z M8,44l4,0 0,4 -4,0 0,-4z M16,44l4,0 0,4 -4,0 0,-4z M20,44l4,0 0,4 -4,0 0,-4z M36,44l4,0 0,4 -4,0 0,-4z M40,44l4,0 0,4 -4,0 0,-4z M56,44l4,0 0,4 -4,0 0,-4z M64,44l4,0 0,4 -4,0 0,-4z M68,44l4,0 0,4 -4,0 0,-4z M76,44l4,0 0,4 -4,0 0,-4z M80,44l4,0 0,4 -4,0 0,-4z M88,44l4,0 0,4 -4,0 0,-4z M92,44l4,0 0,4 -4,0 0,-4z M96,44l4,0 0,4 -4,0 0,-4z M100,44l4,0 0,4 -4,0 0,-4z M108,44l4,0 0,4 -4,0 0,-4z M112,44l4,0 0,4 -4,0 0,-4z M0,48l4,0 0,4 -4,0 0,-4z M8,48l4,0 0,4 -4,0 0,-4z M16,48l4,0 0,4 -4,0 0,-4z M24,48l4,0 0,4 -4,0 0,-4z M32,48l4,0 0,4 -4,0 0,-4z M44,48l4,0 0,4 -4,0 0,-4z M60,48l4,0 0,4 -4,0 0,-4z M68,48l4,0 0,4 -4,0 0,-4z M72,48l4,0 0,4 -4,0 0,-4z M76,48l4,0 0,4 -4,0 0,-4z M84,48l4,0 0,4 -4,0 0,-4z M108,48l4,0 0,4 -4,0 0,-4z M0,52l4,0 0,4 -4,0 0,-4z M4,52l4,0 0,4 -4,0 0,-4z M8,52l4,0 0,4 -4,0 0,-4z M12,52l4,0 0,4 -4,0 0,-4z M16,52l4,0 0,4 -4,0 0,-4z M28,52l4,0 0,4 -4,0 0,-4z M36,52l4,0 0,4 -4,0 0,-4z M48,52l4,0 0,4 -4,0 0,-4z M56,52l4,0 0,4 -4,0 0,-4z M60,52l4,0 0,4 -4,0 0,-4z M64,52l4,0 0,4 -4,0 0,-4z M88,52l4,0 0,4 -4,0 0,-4z M92,52l4,0 0,4 -4,0 0,-4z M96,52l4,0 0,4 -4,0 0,-4z M100,52l4,0 0,4 -4,0 0,-4z M104,52l4,0 0,4 -4,0 0,-4z M108,52l4,0 0,4 -4,0 0,-4z M112,52l4,0 0,4 -4,0 0,-4z M4,56l4,0 0,4 -4,0 0,-4z M8,56l4,0 0,4 -4,0 0,-4z M12,56l4,0 0,4 -4,0 0,-4z M16,56l4,0 0,4 -4,0 0,-4z M24,56l4,0 0,4 -4,0 0,-4z M28,56l4,0 0,4 -4,0 0,-4z M36,56l4,0 0,4 -4,0 0,-4z M48,56l4,0 0,4 -4,0 0,-4z M56,56l4,0 0,4 -4,0 0,-4z M60,56l4,0 0,4 -4,0 0,-4z M64,56l4,0 0,4 -4,0 0,-4z M68,56l4,0 0,4 -4,0 0,-4z M80,56l4,0 0,4 -4,0 0,-4z M84,56l4,0 0,4 -4,0 0,-4z M88,56l4,0 0,4 -4,0 0,-4z M92,56l4,0 0,4 -4,0 0,-4z M100,56l4,0 0,4 -4,0 0,-4z M104,56l4,0 0,4 -4,0 0,-4z M112,56l4,0 0,4 -4,0 0,-4z M0,60l4,0 0,4 -4,0 0,-4z M12,60l4,0 0,4 -4,0 0,-4z M32,60l4,0 0,4 -4,0 0,-4z M64,60l4,0 0,4 -4,0 0,-4z M68,60l4,0 0,4 -4,0 0,-4z M72,60l4,0 0,4 -4,0 0,-4z M76,60l4,0 0,4 -4,0 0,-4z M80,60l4,0 0,4 -4,0 0,-4z M84,60l4,0 0,4 -4,0 0,-4z M108,60l4,0 0,4 -4,0 0,-4z M112,60l4,0 0,4 -4,0 0,-4z M8,64l4,0 0,4 -4,0 0,-4z M24,64l4,0 0,4 -4,0 0,-4z M28,64l4,0 0,4 -4,0 0,-4z M36,64l4,0 0,4 -4,0 0,-4z M40,64l4,0 0,4 -4,0 0,-4z M68,64l4,0 0,4 -4,0 0,-4z M72,64l4,0 0,4 -4,0 0,-4z M80,64l4,0 0,4 -4,0 0,-4z M92,64l4,0 0,4 -4,0 0,-4z M108,64l4,0 0,4 -4,0 0,-4z M0,68l4,0 0,4 -4,0 0,-4z M4,68l4,0 0,4 -4,0 0,-4z M8,68l4,0 0,4 -4,0 0,-4z M12,68l4,0 0,4 -4,0 0,-4z M20,68l4,0 0,4 -4,0 0,-4z M28,68l4,0 0,4 -4,0 0,-4z M32,68l4,0 0,4 -4,0 0,-4z M56,68l4,0 0,4 -4,0 0,-4z M60,68l4,0 0,4 -4,0 0,-4z M64,68l4,0 0,4 -4,0 0,-4z M80,68l4,0 0,4 -4,0 0,-4z M88,68l4,0 0,4 -4,0 0,-4z M92,68l4,0 0,4 -4,0 0,-4z M96,68l4,0 0,4 -4,0 0,-4z M100,68l4,0 0,4 -4,0 0,-4z M108,68l4,0 0,4 -4,0 0,-4z M112,68l4,0 0,4 -4,0 0,-4z M8,72l4,0 0,4 -4,0 0,-4z M12,72l4,0 0,4 -4,0 0,-4z M20,72l4,0 0,4 -4,0 0,-4z M24,72l4,0 0,4 -4,0 0,-4z M32,72l4,0 0,4 -4,0 0,-4z M44,72l4,0 0,4 -4,0 0,-4z M48,72l4,0 0,4 -4,0 0,-4z M52,72l4,0 0,4 -4,0 0,-4z M60,72l4,0 0,4 -4,0 0,-4z M80,72l4,0 0,4 -4,0 0,-4z M104,72l4,0 0,4 -4,0 0,-4z M112,72l4,0 0,4 -4,0 0,-4z M8,76l4,0 0,4 -4,0 0,-4z M32,76l4,0 0,4 -4,0 0,-4z M40,76l4,0 0,4 -4,0 0,-4z M44,76l4,0 0,4 -4,0 0,-4z M56,76l4,0 0,4 -4,0 0,-4z M68,76l4,0 0,4 -4,0 0,-4z M80,76l4,0 0,4 -4,0 0,-4z M84,76l4,0 0,4 -4,0 0,-4z M92,76l4,0 0,4 -4,0 0,-4z M96,76l4,0 0,4 -4,0 0,-4z M108,76l4,0 0,4 -4,0 0,-4z M112,76l4,0 0,4 -4,0 0,-4z M0,80l4,0 0,4 -4,0 0,-4z M4,80l4,0 0,4 -4,0 0,-4z M8,80l4,0 0,4 -4,0 0,-4z M24,80l4,0 0,4 -4,0 0,-4z M28,80l4,0 0,4 -4,0 0,-4z M36,80l4,0 0,4 -4,0 0,-4z M44,80l4,0 0,4 -4,0 0,-4z M48,80l4,0 0,4 -4,0 0,-4z M52,80l4,0 0,4 -4,0 0,-4z M56,80l4,0 0,4 -4,0 0,-4z M60,80l4,0 0,4 -4,0 0,-4z M68,80l4,0 0,4 -4,0 0,-4z M72,80l4,0 0,4 -4,0 0,-4z M80,80l4,0 0,4 -4,0 0,-4z M84,80l4,0 0,4 -4,0 0,-4z M88,80l4,0 0,4 -4,0 0,-4z M92,80l4,0 0,4 -4,0 0,-4z M96,80l4,0 0,4 -4,0 0,-4z M100,80l4,0 0,4 -4,0 0,-4z M112,80l4,0 0,4 -4,0 0,-4z M32,84l4,0 0,4 -4,0 0,-4z M36,84l4,0 0,4 -4,0 0,-4z M44,84l4,0 0,4 -4,0 0,-4z M48,84l4,0 0,4 -4,0 0,-4z M56,84l4,0 0,4 -4,0 0,-4z M64,84l4,0 0,4 -4,0 0,-4z M76,84l4,0 0,4 -4,0 0,-4z M80,84l4,0 0,4 -4,0 0,-4z M96,84l4,0 0,4 -4,0 0,-4z M112,84l4,0 0,4 -4,0 0,-4z M0,88l4,0 0,4 -4,0 0,-4z M4,88l4,0 0,4 -4,0 0,-4z M8,88l4,0 0,4 -4,0 0,-4z M12,88l4,0 0,4 -4,0 0,-4z M16,88l4,0 0,4 -4,0 0,-4z M20,88l4,0 0,4 -4,0 0,-4z M24,88l4,0 0,4 -4,0 0,-4z M32,88l4,0 0,4 -4,0 0,-4z M36,88l4,0 0,4 -4,0 0,-4z M52,88l4,0 0,4 -4,0 0,-4z M56,88l4,0 0,4 -4,0 0,-4z M60,88l4,0 0,4 -4,0 0,-4z M68,88l4,0 0,4 -4,0 0,-4z M76,88l4,0 0,4 -4,0 0,-4z M80,88l4,0 0,4 -4,0 0,-4z M88,88l4,0 0,4 -4,0 0,-4z M96,88l4,0 0,4 -4,0 0,-4z M100,88l4,0 0,4 -4,0 0,-4z M104,88l4,0 0,4 -4,0 0,-4z M112,88l4,0 0,4 -4,0 0,-4z M0,92l4,0 0,4 -4,0 0,-4z M24,92l4,0 0,4 -4,0 0,-4z M36,92l4,0 0,4 -4,0 0,-4z M52,92l4,0 0,4 -4,0 0,-4z M68,92l4,0 0,4 -4,0 0,-4z M76,92l4,0 0,4 -4,0 0,-4z M80,92l4,0 0,4 -4,0 0,-4z M96,92l4,0 0,4 -4,0 0,-4z M112,92l4,0 0,4 -4,0 0,-4z M0,96l4,0 0,4 -4,0 0,-4z M8,96l4,0 0,4 -4,0 0,-4z M12,96l4,0 0,4 -4,0 0,-4z M16,96l4,0 0,4 -4,0 0,-4z M24,96l4,0 0,4 -4,0 0,-4z M32,96l4,0 0,4 -4,0 0,-4z M36,96l4,0 0,4 -4,0 0,-4z M40,96l4,0 0,4 -4,0 0,-4z M48,96l4,0 0,4 -4,0 0,-4z M52,96l4,0 0,4 -4,0 0,-4z M60,96l4,0 0,4 -4,0 0,-4z M68,96l4,0 0,4 -4,0 0,-4z M72,96l4,0 0,4 -4,0 0,-4z M76,96l4,0 0,4 -4,0 0,-4z M80,96l4,0 0,4 -4,0 0,-4z M84,96l4,0 0,4 -4,0 0,-4z M88,96l4,0 0,4 -4,0 0,-4z M92,96l4,0 0,4 -4,0 0,-4z M96,96l4,0 0,4 -4,0 0,-4z M100,96l4,0 0,4 -4,0 0,-4z M112,96l4,0 0,4 -4,0 0,-4z M0,100l4,0 0,4 -4,0 0,-4z M8,100l4,0 0,4 -4,0 0,-4z M12,100l4,0 0,4 -4,0 0,-4z M16,100l4,0 0,4 -4,0 0,-4z M24,100l4,0 0,4 -4,0 0,-4z M36,100l4,0 0,4 -4,0 0,-4z M40,100l4,0 0,4 -4,0 0,-4z M44,100l4,0 0,4 -4,0 0,-4z M56,100l4,0 0,4 -4,0 0,-4z M60,100l4,0 0,4 -4,0 0,-4z M84,100l4,0 0,4 -4,0 0,-4z M112,100l4,0 0,4 -4,0 0,-4z M0,104l4,0 0,4 -4,0 0,-4z M8,104l4,0 0,4 -4,0 0,-4z M12,104l4,0 0,4 -4,0 0,-4z M16,104l4,0 0,4 -4,0 0,-4z M24,104l4,0 0,4 -4,0 0,-4z M60,104l4,0 0,4 -4,0 0,-4z M76,104l4,0 0,4 -4,0 0,-4z M80,104l4,0 0,4 -4,0 0,-4z M84,104l4,0 0,4 -4,0 0,-4z M100,104l4,0 0,4 -4,0 0,-4z M104,104l4,0 0,4 -4,0 0,-4z M108,104l4,0 0,4 -4,0 0,-4z M112,104l4,0 0,4 -4,0 0,-4z M0,108l4,0 0,4 -4,0 0,-4z M24,108l4,0 0,4 -4,0 0,-4z M40,108l4,0 0,4 -4,0 0,-4z M56,108l4,0 0,4 -4,0 0,-4z M64,108l4,0 0,4 -4,0 0,-4z M68,108l4,0 0,4 -4,0 0,-4z M80,108l4,0 0,4 -4,0 0,-4z M84,108l4,0 0,4 -4,0 0,-4z M88,108l4,0 0,4 -4,0 0,-4z M96,108l4,0 0,4 -4,0 0,-4z M100,108l4,0 0,4 -4,0 0,-4z M108,108l4,0 0,4 -4,0 0,-4z M112,108l4,0 0,4 -4,0 0,-4z M0,112l4,0 0,4 -4,0 0,-4z M4,112l4,0 0,4 -4,0 0,-4z M8,112l4,0 0,4 -4,0 0,-4z M12,112l4,0 0,4 -4,0 0,-4z M16,112l4,0 0,4 -4,0 0,-4z M20,112l4,0 0,4 -4,0 0,-4z M24,112l4,0 0,4 -4,0 0,-4z M32,112l4,0 0,4 -4,0 0,-4z M36,112l4,0 0,4 -4,0 0,-4z M40,112l4,0 0,4 -4,0 0,-4z M48,112l4,0 0,4 -4,0 0,-4z M64,112l4,0 0,4 -4,0 0,-4z M68,112l4,0 0,4 -4,0 0,-4z M72,112l4,0 0,4 -4,0 0,-4z M80,112l4,0 0,4 -4,0 0,-4z M84,112l4,0 0,4 -4,0 0,-4z M88,112l4,0 0,4 -4,0 0,-4z M92,112l4,0 0,4 -4,0 0,-4z M96,112l4,0 0,4 -4,0 0,-4z M100,112l4,0 0,4 -4,0 0,-4z M108,112l4,0 0,4 -4,0 0,-4z " stroke="transparent" fill="#2d3748"/></svg></div>
+    <div class="zh">
+      <h3>扫码查看 GitHub 项目</h3>
+      <p>github.com/wangzh12023/ObjectTalk</p>
+      <p class="s">在线演示 · objecttalk-demo.vercel.app/pitch</p>
+    </div>
+    <div class="play">
+      <span class="btn zh"><svg class="i" viewBox="0 0 24 24"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>MIT 开源</span>
+      <span class="stack">React · Three.js · Socket.IO<br>LLM Agent · Hyper3D Rodin</span>
+    </div>
+  </div>
+</div>
+
+<script>
+function fit(){const b=document.getElementById('bn'); b.style.zoom=Math.min((innerHeight-40)/2000,(innerWidth-40)/800).toFixed(4);}
+addEventListener('resize',fit); fit();
+</script>
+</body></html>
